@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="VcsDirectoryMappings">
+    <mapping directory="$PROJECT_DIR$/plaform/api-gateway" vcs="Git" />
+    <mapping directory="$PROJECT_DIR$/plaform/config-server" vcs="Git" />
+    <mapping directory="$PROJECT_DIR$/plaform/service-registry" vcs="Git" />
+    <mapping directory="$PROJECT_DIR$/service/enrollment-service" vcs="Git" />
+    <mapping directory="$PROJECT_DIR$/service/program-service" vcs="Git" />
+    <mapping directory="$PROJECT_DIR$/service/student-service" vcs="Git" />
+    <mapping directory="$PROJECT_DIR$/web-app" vcs="Git" />
+  </component>
+</project>
